@@ -185,14 +185,23 @@
     label.opt{padding:12px 14px;font-size:16px;margin-bottom:9px;}
     .intro-after{font-size:16.5px;line-height:1.4;margin:10px auto 0 auto;}
   }
+  /* v8 (Dec 19 2026): new gold line and intro; tighter spacing so question 1 and all five answers fit on the first screen; light blue accents */
+  .brand .find{text-wrap:balance}
+  .brand .howmany{text-wrap:balance;max-width:640px;margin-left:auto;margin-right:auto;color:#aab4ee}
+  .brand .rule,.progressbar{background:rgba(154,166,232,.35)}
+  label.opt{border-color:rgba(154,166,232,.5)}
+  label.opt input{accent-color:#9aa6e8}
+  .hint{color:#9aa6e8;font-style:italic}
+  @media (min-width:561px){.wrap{padding-top:20px}.brand{margin-bottom:14px}.brand h1{font-size:clamp(36px,4.6vw,58px)}.brand .find{font-size:clamp(22px,2.4vw,30px);margin-top:10px}.brand .howmany{margin-top:8px}.brand .rule{margin-top:16px}.progresstext{margin-top:10px}.card{padding:24px 30px;margin:12px 0}.qtext{font-size:clamp(24px,2.6vw,32px);margin-bottom:16px}label.opt{padding:11px 18px;margin-bottom:8px}}
+  @media (max-width:560px){.brand h1{font-size:32px}.brand .find{font-size:20px;margin-top:6px}.brand .howmany{font-size:14.5px}.card{padding:16px 16px}.qtext{font-size:22px;margin-bottom:12px}label.opt{padding:10px 14px;margin-bottom:8px;font-size:15.5px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="brand">
     <h1>Pattern Report</h1>
-    <p class="find">First, find yourself.</p>
-    <p class="howmany">Your personal Pattern Report arrives by email, showing which patterns have been active in your life.</p>
+    <p class="find">What patterns are organizing your life?</p>
+    <p class="howmany">Answer 10 questions to see which of the 84 human patterns are showing up in your life. The Report is free and arrives by email.</p>
   </div>
   <div id="formview">
     <div class="progresswrap">
